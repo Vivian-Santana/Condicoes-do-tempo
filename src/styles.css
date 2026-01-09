@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #83a4d4, #b6fbff);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+main{
+    background-color: rgba(240, 248, 255, 0.671);
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 800px;
+}
+
+h1{
+    font-size: 3rem;
+    margin-bottom: 2rem;
+}
+
+#form-de-busca form{
+    display: flex;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+#form-de-busca input{
+    flex: 1;
+    height: 32px;
+    border-radius: 5px;
+    border: none;
+    outline:#83a4d4;
+    padding: 0 10px;
+    font-size: 16px;
+}
+
+#form-de-busca{
+    margin-bottom: 1rem;
+}
+
+button{
+    background-color: #4b82d3;
+    color: aliceblue;
+    border: none;
+    border-radius: 2rem;
+    padding: 0rem 1rem;
+    font-weight: bold;
+}
+
+#tempo-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.tempo-dados h2{
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 0.2rem;
+}
+
+.tempo-dados span{
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.icone{
+    background-color: #7e7d7d79;
+    border: none;
+    border-radius: 0.5rem;
+    width: 100px;
+}
